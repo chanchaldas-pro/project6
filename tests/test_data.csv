@@ -1,0 +1,5 @@
+username,password,expected
+tomsmith,SuperSecretPassword!,secure area
+wronguser,SuperSecretPassword!,Your username is invalid
+tomsmith,wrongpassword,Your password is invalid
+,,"Your username is invalid"
